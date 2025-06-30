@@ -1,3 +1,4 @@
 *DAY 1:*
 
-Our team met and we started working on our project. We discussed ideas about how to design the housing system for our Smart Posture Corrector. We looked at some designs, and eventually at the end of the day, we were told that we needed to focus on building the circuit and the *main* functioning part of the system. We decided to work on that on Day 2
+Our team convened to begin work on our Smart Posture Corrector project. During our initial meeting, we spent a significant amount of time discussing various ideas for designing the housing system that would encase the components of our device. We carefully examined different design options, comparing their feasibility, practicality, and how well they might support the intended functionality of the product. Throughout the day, we brainstormed and refined our concepts, trying to balance both form and function. However, by the end of the day, we were advised to shift our focus toward a more immediate priority: building the circuit and developing the core functional system of the device. With this new direction in mind, we concluded that we would begin working on that critical aspect of the project on Day 2.
+
