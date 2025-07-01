@@ -1,1 +1,4 @@
 DAY 4
+Today the group managed to connect the vibration motor to the rest of the circuit. We managed to control the vibration motor as per the extent of the angular changes. In simpler terms, as the degree from the vertical increased, the intensity of vibration increased. Today we managed to get accurate angular changes as well as adjust the intensity of the motor based on the severity of angular change. Besides this we designed the housing for our IMU and the mounting. 
+Problems we encountered: Vibration motor was tough to solder because of wire length. We fixed that using electrical tape and resistors. 
+Besides this we documented some trials of our work and managed to carry out multiple successful trials.
