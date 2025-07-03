@@ -1,1 +1,3 @@
-DAY 5 
+_**DAY 5**_:
+
+Today, we collected our printed neck braces, and tested whether they fit our neck, and they fit perfectly. We were planning to add a box on top of the brace and finish our product. However, we faced another problem. The box was big and heavy , and we believed this was aesthetically unpleasant and unnecessary weight. This problem was resolved, as one of our mentors helped a simple and "compact" solution, quite literally and metaphorically. He suggested we take our neck brace, make it thicker, and make it hollow so that we can add our circuit inside the brace itself, hence making it compact! We decided to work with that and began designing the new neck brace, we first printed out a scaled down model of the brace, with hinges, ( a new feature) to make the PostureCorrector adjustable for any person. We were happy with it and decided to print it - normal scale. We will check it tomorrow, and hopefully, we don't face any more last minute issues.  
